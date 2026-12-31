@@ -6,5 +6,5 @@ for (const ch of input) {
   else if (ch >= "A" && ch <= "Z") output += ch.toLowerCase();
   else output += ch;
 }
-const trimmed = output.replace(/\n+$/, "");
+const trimmed = output.replace(/[\r\n]+$/, "");
 process.stdout.write(trimmed + "\n");
